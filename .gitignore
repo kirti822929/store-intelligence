@@ -1,0 +1,56 @@
+# Virtual Environment
+venv/
+.env
+
+# Python Cache
+__pycache__/
+.pytest_cache/
+
+*.pyc
+*.pyo
+*.pyd
+
+# Database
+store.db
+*.db
+
+# YOLO Models
+yolov8n.pt
+pipeline/yolov8n.pt
+*.pt
+
+# CCTV Videos
+data/
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# VS Code
+.vscode/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Python Build Files
+build/
+dist/
+*.egg-info/
+
+# Streamlit Cache
+.streamlit/secrets.toml
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Test Cache
+.coverage
+htmlcov/
+
+# Temporary Files
+temp/
+tmp/
